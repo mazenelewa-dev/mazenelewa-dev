@@ -23,4 +23,3 @@ Generate TikTok captions and hashtags in 42 languages. Caption generator, hashta
 
 - GitHub: [@kksf9724-code](https://github.com/kksf9724-code)
 - TikTok: [@pingcraft999](https://www.tiktok.com/@pingcraft999)
-- Email: mazencall53@gmail.com
